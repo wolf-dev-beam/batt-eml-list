@@ -1,0 +1,1 @@
+Fetches an EML battery report from an HTTP URL, extracts MIME attachment names and sizes, and prints TSV to stdout while honoring NO_COLOR.
