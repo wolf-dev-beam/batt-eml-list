@@ -1,0 +1,8 @@
+# wolf-dev-beam/batt-eml-list
+__pycache__/
+.venv/
+*.pyc
+.cache/
+*.bak
+.idea/
+.env.*.local
